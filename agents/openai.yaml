@@ -1,0 +1,4 @@
+interface:
+  display_name: "时光蛋糕派对"
+  short_description: "只需昵称和出生年月就能生成生日贺卡，可附生日信和照片"
+  default_prompt: "用 $birthday-card 为我制作时光蛋糕派对生日贺卡，请一次问我需要补充的资料。"
