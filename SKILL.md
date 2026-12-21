@@ -1,5 +1,5 @@
 ---
-name: birthday-card
+name: guoba-birthday-card
 description: 用「时光蛋糕派对」制作个性化互动生日贺卡。适用于用户要生成生日网页、文字蛋糕贺卡、带照片的生日信或可吹蜡烛的生日礼物。收集昵称和生日资料，推算周岁及天数，嵌入用户照片和生日歌，交付单文件 HTML。
 ---
 
